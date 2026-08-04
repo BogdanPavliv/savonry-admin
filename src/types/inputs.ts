@@ -1,4 +1,4 @@
-import { FieldErrors, FieldErrorsImpl, UseFormRegister } from 'react-hook-form';
+import { FieldErrorsImpl, UseFormRegister } from 'react-hook-form';
 
 export interface IInputs {
   username: string

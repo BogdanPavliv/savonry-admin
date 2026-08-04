@@ -476,7 +476,7 @@ const ProductPage = () => {
                     const imgSrc = img.preview
                       ? img.preview
                       : img.original
-                      ? `http://localhost:3002${img.original}`
+                      ? `https://savonry-server-app-gki2.onrender.com${img.original}`
                       : null;
                     if (!imgSrc) return null;
                     return (

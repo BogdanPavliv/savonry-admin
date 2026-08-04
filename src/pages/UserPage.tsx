@@ -162,7 +162,7 @@ const UserPage = () => {
                         src={
                           form.avatar.startsWith("blob:")
                             ? form.avatar
-                            : `http://localhost:3002/${form.avatar}`
+                            : `https://savonry-server-app-gki2.onrender.com/${form.avatar}`
                         }
                         alt="avatar preview"
                       />

@@ -42,7 +42,7 @@ const Header = () => {
               className="header__avatar_img"
               src={
                 user?.avatar
-                  ? `http://localhost:3002/${user.avatar}`
+                  ? `https://savonry-server-app-gki2.onrender.com/${user.avatar}`
                   : "./profile.svg"
               }
               alt="profile"
